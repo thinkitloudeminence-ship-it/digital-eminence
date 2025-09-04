@@ -29,7 +29,7 @@ const Footer = () => {
               gutterBottom
               sx={{ fontWeight: "bold", color: "white" }}
             >
-              DIGITAL EMINENCE
+              enriseskilltech
             </Typography>
             <Typography variant="body2">
               Empowering your digital presence with cutting-edge solutions and
@@ -109,7 +109,7 @@ const Footer = () => {
           }}
         >
           <Typography variant="body2" color="grey.500">
-            © {new Date().getFullYear()} Digital Eminence. All rights reserved.
+            © {new Date().getFullYear()} enriseskilltech. All rights reserved.
           </Typography>
         </Box>
       </Container>
